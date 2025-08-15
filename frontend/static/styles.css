@@ -1,0 +1,119 @@
+*
+{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+header
+{
+    background-color: rgb(237, 115, 140);
+    padding: 40px;
+}
+
+body
+{
+    position: relative;
+}
+
+#b1
+{
+    background-color: rgb(237, 115, 140);
+    padding: 20px;
+    border-radius: 20px;
+    border: none;
+    font-size: 50px;
+    bottom: 20px;
+    right: 20px;
+    position: fixed;
+}
+
+#b1:hover
+{
+    cursor: pointer;
+    opacity: 75%;
+}
+
+#notes
+{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+/* Pop Up Message */
+#pop
+{
+    background-color: rgb(237, 115, 140);
+    display: none; /* Set default to none*/
+    flex-direction: column;
+    width:fit-content;
+    padding: 50px;
+    border-radius: 20px;
+    text-align: left;
+    z-index: 999;
+
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+input, textarea
+{
+    margin: 10px;
+    padding: 10px;
+    background-color: rgb(237, 115, 140);
+    border: black solid 2px;
+
+}
+
+#pop button
+{
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin: 10px;
+}
+
+#pop button:hover
+{
+    background-color: rgb(63, 63, 63);
+    cursor: pointer;
+}
+
+
+.notes1
+{
+    background-color: black;
+    color:white;
+    margin: 40px;
+    border-radius: 20px;
+    padding: 30px;
+    max-width: 400px;
+}
+
+.notes1 button
+{
+    background-color: rgb(237, 115, 140);
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+.notes1 h2
+{
+    color:rgb(237, 115, 140);
+}
+
+
+
+.notes1 button:hover
+{
+   opacity:75%;
+   cursor: pointer;
+}

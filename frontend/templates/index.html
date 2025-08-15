@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes</title>
+    <!-- <link rel="stylesheet" href="styles.css"> -->
+    <link rel="stylesheet" href="{{url_for('static',filename='styles.css')}}"/>
+    <!-- <script src="script.js"></script> -->
+    <script src="{{url_for('static',filename='script.js')}}"></script>
+    
+</head>
+<body>
+    <div id="main">
+        <header>
+            <h1>Notes 📝</h1>
+        </header>
+        <button id="b1" onclick="pop()"> + </button>
+    </div>
+
+    <form id="pop" method="post" action="/add">
+        <h2>Add Note</h2>
+        <input id="i1" name="i1" type="text" placeholder="Reason:"/>
+        <textarea id="t1" name="t1" placeholder="Description"></textarea>
+        <button onclick="add()" type="submit">Add</button>
+        <button onclick="cancel()">Cancel</button>
+    </form>
+
+    <div id="notes">
+        {% for note in notes%}
+        <div class="notes1">
+        <h2> {{note.reason}} </h2>
+        <p>{{note.description}}</p>
+        <form method="post" action="{{url_for('views.delete_note',note_id=note.id)}}">
+            <button type="submit">Delete Item</button>
+        </form>
+        </div>
+        {%endfor%}
+    </div>
+</body>
+</html>
